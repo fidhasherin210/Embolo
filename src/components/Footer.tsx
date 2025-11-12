@@ -46,11 +46,12 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-4 text-white">Products</h4>
             <ul className="space-y-2 text-gray-400">
-              <li className="hover:text-[#1A5F5F] transition-colors">LED Mirrors</li>
+              
               <li className="hover:text-[#1A5F5F] transition-colors">Washbasins</li>
               <li className="hover:text-[#1A5F5F] transition-colors">Color Basins</li>
               <li className="hover:text-[#1A5F5F] transition-colors">Cabinets</li>
               <li className="hover:text-[#1A5F5F] transition-colors">Sanitaryware</li>
+              <li className="hover:text-[#1A5F5F] transition-colors">LED Mirrors</li>
             </ul>
           </div>
 
@@ -67,7 +68,19 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-white/10 pt-8 text-center text-gray-500">
-          <p>&copy; {new Date().getFullYear()} Designed and developed by Aione Spark TechHive LLP © 2025</p>
+<p>
+  &copy; {new Date().getFullYear()} Designed and developed by{" "}
+  <a
+    href="https://share.google/kG9i46KNtSIhMD8xr"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-[#2FA5A5] hover:underline hover:text-[#1A5F5F] transition-colors"
+  >
+    Aione Spark TechHive LLP
+  </a>{" "}
+
+</p>
+
         </div>
       </div>
     </footer>

@@ -197,19 +197,19 @@ const TestimonialCard = ({ name, role, content, rating }: TestimonialCardProps) 
 // Data
 const products = [
   {
-    icon: Sparkles,
-    title: "LED Mirror",
-    description: "Illuminate your space with our premium LED mirrors featuring advanced lighting technology and elegant designs.",
-  },
-  {
-    icon: Palette,
-    title: "Color Basin",
-    description: "Express your style with our vibrant color basin collection, available in various shades and finishes.",
-  },
-  {
+  icon: Palette,
+  title: "Washbasin Cabinet",
+  description: "We specialize in manufacturing premium washbasin cabinets—crafted with precision, modern design, and superior durability.",
+},
+{
     icon: Bath,
     title: "Sanitaryware",
     description: "Comprehensive sanitaryware solutions for modern bathrooms, ensuring quality and durability.",
+  },
+    {
+    icon: Sparkles,
+    title: "LED Mirror",
+    description: "Illuminate your space with our premium LED mirrors featuring advanced lighting technology and elegant designs.",
   },
 ];
 
@@ -259,57 +259,62 @@ const Home = () => {
       </section>
 
       {/* Manufacturing Section */}
-      <section className="py-20 bg-black overflow-hidden">
-        <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-12 items-center pl-6">
-            <motion.div
-              initial={{ opacity: 0, x: -50 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-            >
-              <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">
-                Crafted with
-                <span className="bg-gradient-to-r from-[#1A5F5F] to-[#2FA5A5] bg-clip-text text-transparent"> Precision & Passion</span>
-              </h2>
-              <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                Our state-of-the-art manufacturing facility combines traditional craftsmanship 
-                with modern technology to create bathroom solutions that stand the test of time.
-              </p>
-              <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-                Every product undergoes rigorous quality checks to ensure it meets our 
-                exceptionally high standards before reaching your space.
-              </p>
-               <Link to="/Services">
-              {/* <Button
-                size="lg"
-                className="bg-[#1A5F5F] text-white shadow-[0_0_30px_rgba(26,95,95,0.4)] hover:shadow-transition-all duration-300"
-              >
-                Learn More
-                <ChevronRight className="ml-2 h-5 w-5" />
-              </Button> */}
-              </Link>
-            </motion.div>
+<section className="py-20 bg-black overflow-hidden">
+  <div className="container mx-auto px-4">
+    <div className="grid md:grid-cols-2 gap-12 items-center pl-6">
+      <motion.div
+        initial={{ opacity: 0, x: -50 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.8 }}
+      >
+        <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">
+          Washbasin Cabinet
+          <span className="bg-gradient-to-r from-[#1A5F5F] to-[#2FA5A5] bg-clip-text text-transparent">
+            {" "}Manufacturing Excellence
+          </span>
+        </h2>
+        <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
+          We specialize in crafting premium washbasin cabinets that blend modern aesthetics 
+          with durable functionality. Each piece is designed to elevate your bathroom experience 
+          while offering unmatched practicality.
+        </p>
+        <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
+          From selecting the finest materials to precision cutting and finishing, 
+          our expert team ensures every cabinet reflects superior craftsmanship and 
+          lasting quality.
+        </p>
+        {/* <Link to="/Services">
+          <Button
+            size="lg"
+            className="bg-[#1A5F5F] text-white shadow-[0_0_30px_rgba(26,95,95,0.4)] hover:shadow-[0_0_40px_rgba(26,95,95,0.6)] transition-all duration-300"
+          >
+            Learn More
+            <ChevronRight className="ml-2 h-5 w-5" />
+          </Button>
+        </Link> */}
+      </motion.div>
 
-            <motion.div
-              initial={{ opacity: 0, x: 50 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-              className="relative"
-            >
-              <div className="relative rounded-2xl overflow-hidden shadow-[0_0_40px_rgba(26,95,95,0.3)]">
-                <img
-                  src={manufacturingImg}
-                  alt="Manufacturing Excellence"
-                  className="w-full h-[400px] object-cover rounded-2xl shadow-lg"
-                />
-                <div className="absolute inset-0 bg-gradient-to-br from-[#1A5F5F]/30 via-[#1A5F5F]/10 to-transparent opacity-30" />
-              </div>
-            </motion.div>
-          </div>
+      <motion.div
+        initial={{ opacity: 0, x: 50 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.8 }}
+        className="relative"
+      >
+        <div className="relative rounded-2xl overflow-hidden shadow-[0_0_40px_rgba(26,95,95,0.3)]">
+          <img
+            src={manufacturingImg}
+            alt="Washbasin Cabinet Manufacturing"
+            className="w-full h-[400px] object-cover rounded-2xl shadow-lg"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-[#1A5F5F]/30 via-[#1A5F5F]/10 to-transparent opacity-30" />
         </div>
-      </section>
+      </motion.div>
+    </div>
+  </div>
+</section>
+
 
       {/* Why Choose Us */}
       <section className="py-20 bg-black">

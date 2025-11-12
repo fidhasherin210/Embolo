@@ -6,11 +6,12 @@ import { Link } from "react-router-dom";
 const theme = "#1A5F5F"; // Base brand color
 
 const services = [
-  {
-    icon: Ruler,
-    title: "Custom Design",
-    description: "Tailored bathroom solutions designed to match your unique vision and space requirements.",
-  },
+ {
+  icon: Ruler,
+  title: " Manufacturing",
+  description: "Expertly crafted washbasin cabinets combining modern design, premium materials, and precision manufacturing for lasting quality.",
+},
+
   {
     icon: Wrench,
     title: "Professional Installation",

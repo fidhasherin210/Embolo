@@ -87,115 +87,111 @@ const About = () => {
       </section>
 
       {/* Story Section */}
-      <section className="py-32 relative overflow-hidden">
-        <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-16 items-center">
-            {/* Text */}
-            <motion.div
-              initial={{ opacity: 0, x: -50 }}
-              whileInView={{ opacity: 1, x: 0 }}
+<section className="py-32 relative overflow-hidden">
+  <div className="container mx-auto px-4">
+    <div className="grid md:grid-cols-2 gap-16 items-center">
+      {/* Text */}
+      <motion.div
+        initial={{ opacity: 0, x: -50 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.8 }}
+      >
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.2 }}
+          className="inline-block mb-6"
+        >
+          
+        </motion.div>
+
+        <h2 className="text-3xl md:text-5xl font-black text-white mb-8 leading-tight pl-6">
+       
+          <span className="bg-gradient-to-r from-[#1A5F5F] to-[#218B8B] bg-clip-text text-transparent">
+            Washbasin Cabinet Manufacturing
+          </span>
+        </h2>
+
+       <div className="space-y-6 pl-6 text-white/70">
+  <p>
+    Inspired by a passion to redefine bathroom spaces, we specialize in
+    <span className="text-white font-semibold"> washbasin cabinet manufacturing</span>
+    that blends design innovation with everyday functionality.
+  </p>
+  <p>
+    Every piece is crafted with precision, using premium materials and modern techniques
+    to ensure lasting strength and refined aesthetics.
+  </p>
+  <p>
+    Our commitment to quality and craftsmanship transforms ordinary bathrooms
+    into elegant, functional spaces that stand the test of time.
+  </p>
+</div>
+
+
+        {/* <div className="flex justify-center">
+          <Link to="/Services">
+            <motion.button
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
+              transition={{ delay: 0.6 }}
+              whileHover={{ scale: 1.05 }}
+              className="mt-6 group flex items-center gap-2 pl-8 pr-6 py-3 rounded-full bg-gradient-to-r from-[#1A5F5F] to-[#218B8B] text-white text-sm font-semibold shadow-md hover:shadow-[#1A5F5F]/50 transition-all"
             >
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.2 }}
-                className="inline-block mb-6"
-              >
-                <div className="flex items-center gap-2 text-[#1A5F5F] pl-6">
-                  <div className="w-12 h-[2px] bg-gradient-to-r from-[#1A5F5F] to-[#218B8B]" />
-                  <span className="text-sm font-bold tracking-widest uppercase">
-                    Our Journey
-                  </span>
-                </div>
-              </motion.div>
+              Learn More
+              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            </motion.button>
+          </Link>
+        </div> */}
+      </motion.div>
 
-              <h2 className="text-3xl md:text-5xl font-black text-white mb-8 leading-tight pl-6">
-                Redefining
-                <br />
-                <span className="bg-gradient-to-r from-[#1A5F5F] to-[#218B8B] bg-clip-text text-transparent">
-                  Bathroom Luxury
-                </span>
-              </h2>
+      {/* Image */}
+      <motion.div
+        initial={{ opacity: 0, x: 50 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.8 }}
+        className="relative"
+      >
+        <motion.div
+          whileHover={{ scale: 1.02 }}
+          transition={{ duration: 0.3 }}
+          className="relative rounded-3xl overflow-hidden"
+        >
+          <img
+            src={ourStoryImg}
+            alt="Washbasin Cabinet Manufacturing"
+            className="w-full h-[400px] object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-[#1A5F5F]/20 to-transparent" />
 
-              <div className="space-y-6 pl-6 text-white/70">
-                <p>
-                  Founded with a vision to transform bathroom spaces into luxurious
-                  sanctuaries, we have dedicated ourselves to creating premium sanitaryware
-                  that combines functionality with aesthetic excellence.
-                </p>
-                <p>
-                  Our journey began with a simple belief: every bathroom deserves to be
-                  extraordinary. Today, we stand as a testament to quality craftsmanship
-                  and innovative design.
-                </p>
-                <p>
-                  With state-of-the-art manufacturing facilities and a team of passionate
-                  artisans, we continue to set new standards in the sanitaryware industry.
+          <motion.div
+            initial={{ scale: 0 }}
+            whileInView={{ scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.5, type: "spring" }}
+            className="absolute bottom-6 left-6 backdrop-blur-xl bg-white/10 border border-white/20 rounded-2xl p-6 shadow-2xl"
+          >
+            <div className="flex items-center gap-4">
+              <div className="p-3 rounded-xl bg-gradient-to-br from-[#1A5F5F] to-[#218B8B]">
+                <Award className="w-6 h-6 text-white" />
+              </div>
+              <div>
+                <p className="text-base md:text-2xl font-bold text-white">10+</p>
+                <p className="text-sm md:text-base text-white/70">
+                  Years of Excellence
                 </p>
               </div>
-
-              <div className="flex justify-center">
-                <Link to="/Services">
-                <motion.button
-                  initial={{ opacity: 0 }}
-                  whileInView={{ opacity: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: 0.6 }}
-                  whileHover={{ scale: 1.05 }}
-                  className="mt-6 group flex items-center gap-2 pl-8 pr-6 py-3 rounded-full bg-gradient-to-r from-[#1A5F5F] to-[#218B8B] text-white text-sm font-semibold shadow-md hover:shadow-[#1A5F5F]/50 transition-all"
-                >
-                  Learn More
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </motion.button>
-                </Link>
-              </div>
-            </motion.div>
-
-            {/* Image */}
-            <motion.div
-              initial={{ opacity: 0, x: 50 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-              className="relative"
-            >
-              <motion.div
-                whileHover={{ scale: 1.02 }}
-                transition={{ duration: 0.3 }}
-                className="relative rounded-3xl overflow-hidden"
-              >
-                <img
-                  src={ourStoryImg}
-                  alt="Our Story"
-                  className="w-full h-[400px] object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-br from-[#1A5F5F]/20 to-transparent" />
-
-                <motion.div
-                  initial={{ scale: 0 }}
-                  whileInView={{ scale: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: 0.5, type: "spring" }}
-                  className="absolute bottom-6 left-6 backdrop-blur-xl bg-white/10 border border-white/20 rounded-2xl p-6 shadow-2xl"
-                >
-                  <div className="flex items-center gap-4">
-                    <div className="p-3 rounded-xl bg-gradient-to-br from-[#1A5F5F] to-[#218B8B]">
-                      <Award className="w-6 h-6 text-white" />
-                    </div>
-                    <div>
-                      <p className="text-base md:text-2xl font-bold text-white">10+</p>
-                      <p className="text-sm md:text-base text-white/70">Years Excellence</p>
-                    </div>
-                  </div>
-                </motion.div>
-              </motion.div>
-            </motion.div>
-          </div>
-        </div>
-      </section>
+            </div>
+          </motion.div>
+        </motion.div>
+      </motion.div>
+    </div>
+  </div>
+</section>
 
       {/* Values */}
       <section className="py-8 relative">

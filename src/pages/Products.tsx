@@ -7,7 +7,7 @@ import Navigation from "@/components/Navigation";
 import { Sparkles, Filter } from "lucide-react";
 import { supabase } from "@/supabaseClient";
 
-const categories = ["All", "LED Mirrors", "Washbasins", "Cabinets", "Sanitaryware", "Designer Table Top"];
+const categories = ["All", "Washbasins", "Cabinets", "Sanitaryware", "Designer Table Top", "LED Mirrors"];
 
 type ProductFromDB = {
   id: number;
@@ -102,35 +102,9 @@ const fallbackProducts = [
     price: "9300/-", 
     image_url: "/products/products-06.jpeg" 
   },
-  { 
-    id: 10, 
-    name: "LED Mirrors", 
-    description: " EL 2022 B", 
-    size: "Cabinet (24”x 18” x 16”)  ", 
-    category: "LED Mirrors", 
-    price: "7000/-", 
-    image_url: "/products/0D6A8659.jpg" 
-  },
-   { 
-    id: 11, 
-    name: "LED Mirrors", 
-    description: "EL 3024 B", 
-    size: "Cabinet (24”x 18” x 32”) ", 
-    category: "LED Mirrors", 
-    price: "10000/-   ", 
-    image_url: "/products/0D6A2662.jpg" 
-  },
-  { 
-    id: 12, 
-    name: "LED Mirrors", 
-    description: "L 2045 M", 
-    size: "Cabinet (24”x 18” x 16”)  ", 
-    category: "LED Mirrors", 
-    price: " 13000/-  ", 
-    image_url: "/products/0D6A3455.jpg" 
-  },
+
     { 
-    id: 13, 
+    id: 10, 
     name: "LUNAR", 
     description: "LUNAR", 
     size: "670 X 370 X 739mm ", 
@@ -139,7 +113,7 @@ const fallbackProducts = [
     image_url: "/products/sanitary-01.jpg" 
   },
    { 
-    id: 14, 
+    id: 11, 
     name: "NEXO", 
     description: "NEXO", 
     size: "670 X 360 X 715 mm", 
@@ -148,7 +122,7 @@ const fallbackProducts = [
     image_url: "/products/sanitary-02.jpg" 
   },
   { 
-    id: 15, 
+    id: 12, 
     name: "SCOP", 
     description: "SCOP", 
     size: " 670 X 360 X725  ", 
